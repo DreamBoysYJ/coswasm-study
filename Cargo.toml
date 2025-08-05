@@ -1,0 +1,15 @@
+[package]
+name = "nameservice"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cosmwasm-std = "1.5.4"
+base64ct = "=1.6.0"
+cosmwasm-schema = "1.5.4"
+cw-storage-plus = "0.13.4"
+thiserror = "1.0.31"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
